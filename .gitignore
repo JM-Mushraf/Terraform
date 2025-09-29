@@ -1,4 +1,29 @@
-.terraform
+# Ignore Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Ignore variable files (usually contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Local override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Plan files
+*.tfplan
+
+# Terraform lock files (can be repo-specific, but usually safe to ignore)
 .terraform.lock.hcl
-terraform.tfstate.backup
-terraform.tfstate
+
+# Hidden .terraform directories
+.terraform/
+
+# VSCode settings
+.vscode/
